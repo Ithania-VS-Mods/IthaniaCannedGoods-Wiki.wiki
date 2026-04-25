@@ -50,3 +50,9 @@ This is one of the key differences between cans and [[Glass Jars]] — jars can 
 ## Hot cans
 
 Preserved Cans come out of the Pressure Cooker at high temperature. Use [[Canning Tongs]] to handle them safely. Cans don't shatter like jars, but the [[Hot System]] still applies.
+
+
+
+
+<img width="480" height="270" alt="canthrow" src="https://github.com/user-attachments/assets/549e20e1-ef33-42c8-a028-8e466c278dc6" />
+
