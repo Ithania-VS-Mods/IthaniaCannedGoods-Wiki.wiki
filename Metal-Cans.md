@@ -14,6 +14,8 @@ Before it can hold food, a Steel Can has to go through the [[Tinning Process]] â
 
 *The amount of cassiterite per can is configurable via ConfigLib.*
 
+<img width="480" height="270" alt="canthrow" src="https://github.com/user-attachments/assets/549e20e1-ef33-42c8-a028-8e466c278dc6" />
+
 ## Filled Can
 
 An Empty Can filled at the Canning Bench. The can now shows its stored ingredients, but the contents are still raw and will continue to spoil. Sealing comes next.
@@ -50,9 +52,3 @@ This is one of the key differences between cans and [[Glass Jars]] â€” jars can 
 ## Hot cans
 
 Preserved Cans come out of the Pressure Cooker at high temperature. Use [[Canning Tongs]] to handle them safely. Cans don't shatter like jars, but the [[Hot System]] still applies.
-
-
-
-
-<img width="480" height="270" alt="canthrow" src="https://github.com/user-attachments/assets/549e20e1-ef33-42c8-a028-8e466c278dc6" />
-
