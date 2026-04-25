@@ -6,8 +6,7 @@ New to the mod? [[Introduction]] walks through the whole thing at a high level. 
 
 ## Two tracks, one bench
 
-Both tracks share the [[Canning Bench]] for filling, then split off. Pick one or run both.
-
+Both tracks share the [[Canning Bench]] for filling, then split off.
 ### Metal Cans
 
 The highest preservation in the mod (around **25x** the base spoil rate) but also the most involved to set up. You forge steel cans, tin them in a cassiterite barrel, fill them, seal them on the [[Canning Press]], then pressure cook them. Preserved cans need a [[Can Opener]] to open.
