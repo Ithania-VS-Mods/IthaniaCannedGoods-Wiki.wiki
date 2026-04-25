@@ -14,7 +14,8 @@ Before it can hold food, a Steel Can has to go through the [[Tinning Process]] â
 
 *The amount of cassiterite per can is configurable via ConfigLib.*
 
-<img width="480" height="270" alt="canthrow" src="https://github.com/user-attachments/assets/549e20e1-ef33-42c8-a028-8e466c278dc6" />
+<img width="600" height="338" alt="canthrow" src="https://github.com/user-attachments/assets/4f1a1211-bbda-4893-9f49-e058243165d3" />
+
 
 ## Filled Can
 
